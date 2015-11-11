@@ -1,5 +1,3 @@
-
-#Getting Started#
 Start the HTTP server by adding the following to your application startup...
 
     var http = Shows.HttpServer.Create(s =>
