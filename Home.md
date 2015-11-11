@@ -1,1 +1,1 @@
-Welcome to the shows wiki!
+[[Getting Started|getting-started]]
