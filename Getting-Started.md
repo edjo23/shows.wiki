@@ -16,3 +16,5 @@ After the package is installed update the Main method in the Program class to lo
         Console.WriteLine("Press any key to exit.");
         Console.ReadKey();
     }
+
+The files added to the StaticRoot directory by the Shows.Start package are currently not set to copy on build. You will need to set this property manually on each file to make the files available at run time.
